@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-Unai Martinez built the Fantasy Manager app as a Freemium app. This SERVICE is provided by Unai Martinez at no cost and is intended for use as is.
+Unai Martinez built the Botball app as a Freemium app. This SERVICE is provided by Unai Martinez at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
@@ -60,6 +60,8 @@ Our Service may give You the ability to delete certain information about You fro
 You may delete Your information at any time by signing in to Your Account, if you have one, and visiting the account settings section that allows you to manage Your personal information. You may also contact Us to request access to, correct, or delete any personal information that You have provided to Us.
 
 Please note, however, that We may need to retain certain information when we have a legal obligation or lawful basis to do so.
+
+To request account and data deletion without using the app, email umartinez87@gmail.com with the subject “Botball account deletion.”
 
 **Changes to This Privacy Policy**
 
