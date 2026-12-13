@@ -10,7 +10,7 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 **Information Collection and Use**
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to user access. The information that I request will be retained on your device and is not collected by me in any way.
+For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to user access. Some of it, such as your account and the leagues you follow, is stored with Firebase (Google) so the app can work across devices..
 
 The app does use third-party services that may collect information used to identify you.
 
