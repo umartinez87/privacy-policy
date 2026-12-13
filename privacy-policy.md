@@ -23,6 +23,12 @@ Link to the privacy policy of third-party service providers used by the app
 
 I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
 
+**Crash Reports**
+
+To find and fix problems, the iOS and Android apps send a crash report through Firebase Crashlytics, a Google service, when the app crashes or hits an unexpected error. A report contains the technical details of the error (where in the app it happened), the state of the app at that moment, information about your device (such as its model, operating system version, free memory and storage), the app version, an identifier that Crashlytics creates for your installation of the app, and the internal user ID of your Botball account. It does not contain your email address or your passwords.
+
+Crash reports are used only to diagnose and fix errors in the app. They are not used for advertising, not sold, and not shared with anyone other than Google, which processes them on my behalf. Crashlytics keeps crash reports for 90 days and then deletes them.
+
 **Cookies**
 
 Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
@@ -37,6 +43,7 @@ I may employ third-party companies and individuals due to the following reasons:
 *   To provide the Service on our behalf;
 *   To perform Service-related services; or
 *   To assist us in analyzing how our Service is used.
+*   [Firebase, including Firebase Crashlytics (Google)](https://firebase.google.com/support/privacy)
 
 I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
 
@@ -67,7 +74,7 @@ To request account and data deletion without using the app, email umartinez87@gm
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2022-08-07
+This policy is effective as of 2022-08-07 and was last updated on 2026-12-13
 
 **Contact Us**
 
